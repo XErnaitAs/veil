@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Veil</string>
+    <string name="w_battery">Veil · Batterie</string>
+    <string name="w_clock">Veil · Horloge</string>
+    <string name="w_shortcuts">Veil · Raccourcis</string>
+    <string name="w_battery_desc">Niveau, état de charge et température</string>
+    <string name="w_clock_desc">Heure et date épurées</string>
+    <string name="w_shortcuts_desc">Wi-Fi, son, écran et Bluetooth en un tap</string>
+</resources>
